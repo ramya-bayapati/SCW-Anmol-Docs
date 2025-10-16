@@ -1,0 +1,13 @@
+- action
+
+
+List Event
+Fetch XML 
+Initialize Varaibale Corg
+Apply to each
+List Communication Org(COrg)
+Apply to each
+Append variable Corg
+Select Action
+CSV table
+Sharepoint

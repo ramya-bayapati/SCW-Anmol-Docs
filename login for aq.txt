@@ -1,0 +1,58 @@
+new entity
+validated aq reference number
+primary field as auto number   --- this will be linked to BPF stage when validation outcome = accepted, new record will be 
+
+
+<QuickForms><QuickFormIds><QuickFormId entityname="aqu_Address">ad1dee95-1485-ed11-81ad-6045bd0e7f5f</QuickFormId></QuickFormIds></QuickForms>
+
+ad1dee95-1485-ed11-81ad-6045bd0e7f5f
+ad1dee95-1485-ed11-81ad-6045bd0e7f5f
+
+<QuickForms><QuickFormIds><QuickFormId entityname="aqu_Address">ad1dee95-1485-ed11-81ad-6045bd0e7f5f</QuickFormId></QuickFormIds></QuickForms>
+
+
+Regarding service reason filter part.. That's not a bug.. service reason field is a single line text and filter can't be applied on that. Filtering was a part of 88093 US, and there it's working fine. 
+
+
+
+
+5e55083e-fbd6-415b-86a1-4634a781dcf3
+5e55083e-fbd6-415b-86a1-4634a781dcf3
+
+ad1dee95-1485-ed11-81ad-6045bd0e7f5f
+ad1dee95-1485-ed11-81ad-6045bd0e7f5f
+
+
+
+
+Job1 -- accpeted-- aq --1
+job2-- in progress --aq not created
+job 3--- accpeted -- aq2
+
+..
+
+
+create workflow
+
+if validation outcome is accepted
+update aq reference 001
+get aq
+app
+end AQ - 001
+
+
+
+
+formContext.getAttribute("aqu_servicereason").addOnChange(ShowHide(sectionArray, false))
+
+function HideShowTab(isVisible, tabName) 
+{
+ for (var count = 0; count < tabName.length; count++) 
+{
+ if (Xrm.Page.ui.tabs.get(tabName[count]) != null) 
+{
+ Xrm.Page.ui.tabs.get(tabName[count]).setVisible(isVisible);
+ } } }
+
+
+
